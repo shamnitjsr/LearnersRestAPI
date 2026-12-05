@@ -1,7 +1,7 @@
 trigger:
   - main
 
-# Corresponds to disableConcurrentBuilds()
+# Corresponds to disableConcurrentBuilds()--Shambhu
 lockBehavior: sequential
 
 # Corresponds to agent any / Windows bat runner setup
